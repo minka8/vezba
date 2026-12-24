@@ -1,2 +1,2 @@
-readme... koji je u naslovu
+read me promenjen u mainu
 
